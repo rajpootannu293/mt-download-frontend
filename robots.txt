@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mt-download-frontend.rajpootannu293.workers.dev/sitemap.xml
